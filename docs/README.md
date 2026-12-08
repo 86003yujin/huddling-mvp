@@ -12,5 +12,6 @@ Claude는 기능을 만들기 전에 이 폴더의 문서를 먼저 읽어요.
 | `ect/02_interview_tally.md` | Tally 설문지 |
 | `03_domain-story.md` | 도메인 스토리 |
 | `04_prd.md` | PRD (만들 기능 정리) |
+| `decisions.md` | 구현 전에 정한 것 (화면·저장·권한 결정 기록) |
 
 문서를 하나 완성할 때마다 위 이름 그대로 이 폴더에 저장해 주세요.
